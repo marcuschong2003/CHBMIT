@@ -1,0 +1,194 @@
+F:\>python undersampling.py
+[3, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21]
+[3, 8, 10, 11, 12, 13, 14, 15, 16, 18, 20, 21]
+Time used to read Non-Ictal and Ictal data for patient 1: 1213.4035198688507 seconds
+(266937, 2560)
+(266937,)
+(266937,)
+Final Healthy Train Size: (213532, 2560)
+Final Healthy Train Size: (213532,)
+Final Healthy Validation Size: (53405, 2560)
+Final Healthy Validation Size: (53405,)
+Time to process healthy data: 1403.8982782363892
+Final Ictal Train Size: (1080, 2560)
+Final Ictal Train Size: (1080,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Time to process ictal data: 0.3789799213409424
+Undersampled Size: (11880, 2560)
+Undersampled Size: (11880,)
+Time to undersample: 740.0418276786804
+Time to calculate distances: 38.212608337402344
+Medoids Size: (10800, 2560)
+Time to do k medoids clustering: 2.7833292484283447
+Time to recompile undersampled data: 63.34186506271362
+C:\Users\marcu\AppData\Roaming\Python\Python311\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\marcu\AppData\Roaming\Python\Python311\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\subprocess.py", line 1024, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Program Files\Python311\Lib\subprocess.py", line 1493, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Oversampled Size: (21600, 2560)
+Oversampled Size: (21600,)
+Time to do ictal oversampling: 10.963222980499268
+Patient 0 Sanity Check:
+Final Healthy Train Size: (213532, 2560)
+Final Healthy Train Size: (213532,)
+Final Healthy Validation Size: (53405, 2560)
+Final Healthy Validation Size: (53405,)
+Final Healthy Test Size: (66746, 2560)
+Final Healthy Test Size: (66746,)
+Final Ictal Train Size: (1080, 2560)
+Final Ictal Train Size: (1080,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Undersampled Size: (11880, 2560)
+Undersampled Size: (11880,)
+Medoids Size: (10800, 2560)
+Oversampled Size: (21600, 2560)
+Oversampled Size: (21600,)
+Time used to read Non-Ictal and Ictal data for patient 2: 1636.2619960308075 seconds
+(232576, 2560)
+(232576,)
+(232576,)
+Final Healthy Train Size: (186047, 2560)
+Final Healthy Train Size: (186047,)
+Final Healthy Validation Size: (46529, 2560)
+Final Healthy Validation Size: (46529,)
+Time to process healthy data: 1390.6234967708588
+Final Ictal Train Size: (390, 2560)
+Final Ictal Train Size: (390,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Time to process ictal data: 68.47718286514282
+Undersampled Size: (4290, 2560)
+Undersampled Size: (4290,)
+Time to undersample: 320.6161952018738
+Time to calculate distances: 0.891232967376709
+Medoids Size: (3900, 2560)
+Time to do k medoids clustering: 0.3122825622558594
+Time to recompile undersampled data: 0.06952691078186035
+Oversampled Size: (7800, 2560)
+Oversampled Size: (7800,)
+Time to do ictal oversampling: 0.40929627418518066
+Patient 1 Sanity Check:
+Final Healthy Train Size: (186047, 2560)
+Final Healthy Train Size: (186047,)
+Final Healthy Validation Size: (46529, 2560)
+Final Healthy Validation Size: (46529,)
+Final Healthy Test Size: (58143, 2560)
+Final Healthy Test Size: (58143,)
+Final Ictal Train Size: (390, 2560)
+Final Ictal Train Size: (390,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Undersampled Size: (4290, 2560)
+Undersampled Size: (4290,)
+Medoids Size: (3900, 2560)
+Oversampled Size: (7800, 2560)
+Oversampled Size: (7800,)
+Time used to read Non-Ictal and Ictal data for patient 3: 1645.9906823635101 seconds
+(250193, 2560)
+(250193,)
+(250193,)
+Final Healthy Train Size: (200145, 2560)
+Final Healthy Train Size: (200145,)
+Final Healthy Validation Size: (50048, 2560)
+Final Healthy Validation Size: (50048,)
+Time to process healthy data: 1444.0061204433441
+Final Ictal Train Size: (965, 2560)
+Final Ictal Train Size: (965,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Time to process ictal data: 0.49139857292175293
+Undersampled Size: (10615, 2560)
+Undersampled Size: (10615,)
+Time to undersample: 650.5194308757782
+Time to calculate distances: 52.24726605415344
+Medoids Size: (9650, 2560)
+Time to do k medoids clustering: 1.573474407196045
+Time to recompile undersampled data: 46.90899157524109
+Oversampled Size: (19300, 2560)
+Oversampled Size: (19300,)
+Time to do ictal oversampling: 3.0765788555145264
+Patient 2 Sanity Check:
+Final Healthy Train Size: (200145, 2560)
+Final Healthy Train Size: (200145,)
+Final Healthy Validation Size: (50048, 2560)
+Final Healthy Validation Size: (50048,)
+Final Healthy Test Size: (62560, 2560)
+Final Healthy Test Size: (62560,)
+Final Ictal Train Size: (965, 2560)
+Final Ictal Train Size: (965,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Undersampled Size: (10615, 2560)
+Undersampled Size: (10615,)
+Medoids Size: (9650, 2560)
+Oversampled Size: (19300, 2560)
+Oversampled Size: (19300,)
+Time used to read Non-Ictal and Ictal data for patient 4: 20805.90349841118 seconds
+(1032354, 2560)
+(1032354,)
+(1032354,)
+Final Healthy Train Size: (825883, 2560)
+Final Healthy Train Size: (825883,)
+Final Healthy Validation Size: (206471, 2560)
+Final Healthy Validation Size: (206471,)
+Time to process healthy data: 16563.770028829575
+Final Ictal Train Size: (896, 2560)
+Final Ictal Train Size: (896,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Time to process ictal data: 0.5360260009765625
+Undersampled Size: (9856, 2560)
+Undersampled Size: (9856,)
+Time to undersample: 2797.3390271663666
+Time to calculate distances: 779.4670753479004
+Medoids Size: (8960, 2560)
+Time to do k medoids clustering: 7.108721017837524
+Time to recompile undersampled data: 0.994389533996582
+Oversampled Size: (17920, 2560)
+Oversampled Size: (17920,)
+Time to do ictal oversampling: 6.320246934890747
+Patient 3 Sanity Check:
+Final Healthy Train Size: (825883, 2560)
+Final Healthy Train Size: (825883,)
+Final Healthy Validation Size: (206471, 2560)
+Final Healthy Validation Size: (206471,)
+Final Healthy Test Size: (258106, 2560)
+Final Healthy Test Size: (258106,)
+Final Ictal Train Size: (896, 2560)
+Final Ictal Train Size: (896,)
+Final Ictal Validation Size: (46, 2560)
+Final Ictal Validation Size: (46,)
+Final Ictal Test Size: (23, 2560)
+Final Ictal Test Size: (23,)
+Undersampled Size: (9856, 2560)
+Undersampled Size: (9856,)
+Medoids Size: (8960, 2560)
+Oversampled Size: (17920, 2560)
+Oversampled Size: (17920,)
